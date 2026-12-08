@@ -5,6 +5,7 @@
 Double or Half is made by Balkrishna Enterprise. It is free to play, works offline, shows ads, has no in-app purchases and needs no account. Android 6.0 and later.
 
 ## Pages
+- [Get it on Google Play](https://play.google.com/store/apps/details?id=com.balkrishnaenterprise.doubleorhalf)
 - [Home](https://balkrishnagames.github.io/doubleorhalf_public/): what the game is, features and answers to common questions
 - [Privacy policy](https://balkrishnagames.github.io/doubleorhalf_public/privacy-policy.html): what data the game and its ad partners use
 - [Support](https://balkrishnagames.github.io/doubleorhalf_public/support.html): help and contact
